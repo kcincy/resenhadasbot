@@ -1,0 +1,20 @@
+{
+  "name": "resenhadas-bot",
+  "version": "1.0.0",
+  "description": "ResenhadasBOT: ranking de horas em call e avisos de início da resenha.",
+  "private": true,
+  "main": "src/index.js",
+  "engines": {
+    "node": ">=24.17.0"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node --test src/tests/*.test.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "discord.js": "^14.28.1"
+  }
+}
